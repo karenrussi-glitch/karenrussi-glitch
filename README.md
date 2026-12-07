@@ -21,7 +21,9 @@ Actualmente estoy construyendo soluciones de análisis de datos y visualización
 - Ecommerce Business Analytics
 - Real Estate Market Analysis
 - Power BI Dashboards
-- Busco oportunidades como
+
+##Busco oportunidades como:
+
 - Data Analyst
 - BI Analyst
 - Reporting Analyst
